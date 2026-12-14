@@ -1,0 +1,12 @@
+{
+  "name": "matchroom-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "mkdir -p app && unzip -o whos-your-match.zip -d app && cd app && npm install",
+    "start": "cd app && npm start"
+  }
+}
